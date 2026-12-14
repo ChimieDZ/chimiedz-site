@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Demande de devis | ChimieDZ</title>
+  <meta name="description" content="Demandez un devis gratuit pour vos produits chimiques professionnels en Algérie. Réponse sous 48 h ouvrées.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ChimieDZ">
+  <meta property="og:title" content="Demande de devis | ChimieDZ">
+  <meta property="og:description" content="Demandez un devis gratuit pour vos produits chimiques professionnels en Algérie. Réponse sous 48 h ouvrées.">
+  <meta property="og:url" content="https://chimiedz.com/devis.html">
+  <meta property="og:locale" content="fr_DZ">
+  <link rel="canonical" href="https://chimiedz.com/devis.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="index.html"><span class="mark">Ch</span>Chimie<span class="dz-tag">DZ</span></a>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="produits.html">Produits</a>
+    <a href="partenaires.html">Fournisseurs</a>
+    <a class="btn sm" href="devis.html">Demander un devis</a>
+  </nav>
+</header>
+<main>
+  <section class="narrow">
+    <p class="kicker"><svg width="24" height="16" viewBox="0 0 900 600" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex-shrink:0">
+  <rect width="450" height="600" fill="#006633"/>
+  <rect x="450" width="450" height="600" fill="#ffffff"/>
+  <path d="M 580,200 A 150,150 0 1,0 580,400 A 120,120 0 1,1 580,200 Z" fill="#d21034"/>
+  <polygon points="575,300 494,326 544,257 544,343 494,274" fill="#d21034"/>
+</svg> Devis gratuit sous 48 h</p>
+    <h1>Demande de devis</h1>
+    <p class="lead">Réponse sous 48 h ouvrées. Service réservé aux entreprises et institutions en Algérie.</p>
+    <div class="form-card">
+      <form id="devisForm" method="POST" action="https://api.web3forms.com/submit">
+        <input type="hidden" name="access_key" value="VOTRE_CLE_WEB3FORMS">
+        <input type="hidden" name="subject" value="Nouvelle demande de devis — ChimieDZ">
+        <input type="hidden" name="from_name" value="ChimieDZ Site Web">
+        <input type="hidden" name="type_demande" value="Demande de devis">
+        <input type="checkbox" name="botcheck" style="display:none!important" tabindex="-1" autocomplete="off">
+        <label>Nom et prénom<input name="nom" required maxlength="100" autocomplete="name"></label>
+        <label>Société / Organisme<input name="societe" required maxlength="120" autocomplete="organization"></label>
+        <label>N° de registre de commerce (RC) ou carte professionnelle<input name="rc" required maxlength="60" placeholder="Ex. 42/00-1234567B23"></label>
+        <label>Secteur
+          <select name="secteur" id="secteur" required>
+            <option value="">Choisir un secteur</option>
+            <option>Pétrochimie et lubrifiants</option>
+            <option>Traitement de l'eau</option>
+            <option>Agriculture</option>
+            <option>Agroalimentaire</option>
+            <option>Peintures et revêtements</option>
+            <option>Laboratoire</option>
+            <option>Hygiène et entretien</option>
+            <option>Plastiques et polymères</option>
+            <option>BTP et construction</option>
+            <option>Pharmacie et cosmétique</option>
+            <option>Mines et métallurgie</option>
+            <option>Textile et cuir</option>
+            <option>Autre</option>
+          </select>
+        </label>
+        <label>Produit recherché<textarea name="besoin" id="besoin" rows="5" required maxlength="2000" placeholder="Nom du produit, pureté ou concentration, conditionnement, usage"></textarea></label>
+        <label>Quantité et fréquence<input name="quantite" maxlength="120" placeholder="Par exemple 500 kg par mois"></label>
+        <label>Wilaya de livraison
+          <select name="wilaya" required>
+            <option value="">Choisir une wilaya</option>
+            <option value="01 - Adrar">01 - Adrar</option>
+            <option value="02 - Chlef">02 - Chlef</option>
+            <option value="03 - Laghouat">03 - Laghouat</option>
+            <option value="04 - Oum El Bouaghi">04 - Oum El Bouaghi</option>
+            <option value="05 - Batna">05 - Batna</option>
+            <option value="06 - Béjaïa">06 - Béjaïa</option>
+            <option value="07 - Biskra">07 - Biskra</option>
+            <option value="08 - Béchar">08 - Béchar</option>
+            <option value="09 - Blida">09 - Blida</option>
+            <option value="10 - Bouira">10 - Bouira</option>
+            <option value="11 - Tamanrasset">11 - Tamanrasset</option>
+            <option value="12 - Tébessa">12 - Tébessa</option>
+            <option value="13 - Tlemcen">13 - Tlemcen</option>
+            <option value="14 - Tiaret">14 - Tiaret</option>
+            <option value="15 - Tizi Ouzou">15 - Tizi Ouzou</option>
+            <option value="16 - Alger">16 - Alger</option>
+            <option value="17 - Djelfa">17 - Djelfa</option>
+            <option value="18 - Jijel">18 - Jijel</option>
+            <option value="19 - Sétif">19 - Sétif</option>
+            <option value="20 - Saïda">20 - Saïda</option>
+            <option value="21 - Skikda">21 - Skikda</option>
+            <option value="22 - Sidi Bel Abbès">22 - Sidi Bel Abbès</option>
+            <option value="23 - Annaba">23 - Annaba</option>
+            <option value="24 - Guelma">24 - Guelma</option>
+            <option value="25 - Constantine">25 - Constantine</option>
+            <option value="26 - Médéa">26 - Médéa</option>
+            <option value="27 - Mostaganem">27 - Mostaganem</option>
+            <option value="28 - M'Sila">28 - M'Sila</option>
+            <option value="29 - Mascara">29 - Mascara</option>
+            <option value="30 - Ouargla">30 - Ouargla</option>
+            <option value="31 - Oran">31 - Oran</option>
+            <option value="32 - El Bayadh">32 - El Bayadh</option>
+            <option value="33 - Illizi">33 - Illizi</option>
+            <option value="34 - Bordj Bou Arreridj">34 - Bordj Bou Arreridj</option>
+            <option value="35 - Boumerdès">35 - Boumerdès</option>
+            <option value="36 - El Tarf">36 - El Tarf</option>
+            <option value="37 - Tindouf">37 - Tindouf</option>
+            <option value="38 - Tissemsilt">38 - Tissemsilt</option>
+            <option value="39 - El Oued">39 - El Oued</option>
+            <option value="40 - Khenchela">40 - Khenchela</option>
+            <option value="41 - Souk Ahras">41 - Souk Ahras</option>
+            <option value="42 - Tipaza">42 - Tipaza</option>
+            <option value="43 - Mila">43 - Mila</option>
+            <option value="44 - Aïn Defla">44 - Aïn Defla</option>
+            <option value="45 - Naâma">45 - Naâma</option>
+            <option value="46 - Aïn Témouchent">46 - Aïn Témouchent</option>
+            <option value="47 - Ghardaïa">47 - Ghardaïa</option>
+            <option value="48 - Relizane">48 - Relizane</option>
+            <option value="49 - Timimoun">49 - Timimoun</option>
+            <option value="50 - Bordj Badji Mokhtar">50 - Bordj Badji Mokhtar</option>
+            <option value="51 - Ouled Djellal">51 - Ouled Djellal</option>
+            <option value="52 - Béni Abbès">52 - Béni Abbès</option>
+            <option value="53 - In Salah">53 - In Salah</option>
+            <option value="54 - In Guezzam">54 - In Guezzam</option>
+            <option value="55 - Touggourt">55 - Touggourt</option>
+            <option value="56 - Djanet">56 - Djanet</option>
+            <option value="57 - El M'Ghair">57 - El M'Ghair</option>
+            <option value="58 - El Meniaa">58 - El Meniaa</option>
+          </select>
+        </label>
+        <label>Téléphone<input name="tel" type="tel" required maxlength="30" autocomplete="tel" placeholder="05XX XX XX XX"></label>
+        <label>E-mail<input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+        <label class="chk"><input type="checkbox" name="pro" required> Je confirme agir pour une entreprise ou une institution en Algérie.</label>
+        <label class="chk"><input type="checkbox" name="consent" required> J'accepte que ces informations soient transmises à un fournisseur pour répondre à ma demande.</label>
+        <button class="btn" type="submit">Envoyer la demande</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="fcols">
+    <div>
+      <strong>ChimieDZ 🇩🇿</strong>
+      <p>Produits chimiques pour les professionnels en Algérie. Nous vous mettons en relation avec le bon fournisseur sur les 58 wilayas.</p>
+    </div>
+    <div>
+      <strong>Contact</strong>
+      <p>Tipaza, Algérie<br><a href="tel:+213549745309">0549 74 53 09</a> (Dim–Jeu, 8h30–17h)<br><a href="mailto:abdelhalimakrour@gmail.com">abdelhalimakrour@gmail.com</a></p>
+    </div>
+    <div>
+      <strong>Liens</strong>
+      <p><a href="produits.html">Catalogue par secteur</a><br><a href="devis.html">Demande de devis</a><br><a href="partenaires.html">Devenir fournisseur partenaire</a><br><a href="mentions-legales.html">Mentions légales et conditions</a></p>
+    </div>
+  </div>
+  <p class="small">ChimieDZ est un intermédiaire : la vente, la livraison et la conformité des produits relèvent du fournisseur. Service réservé aux professionnels en Algérie.</p>
+</footer>
+<a class="wa" href="https://wa.me/213549745309?text=Bonjour%20ChimieDZ%2C%20je%20souhaite%20obtenir%20un%20devis%20pour%20un%20produit%20chimique." aria-label="Écrire sur WhatsApp">WhatsApp <small>• Dim–Jeu 8h30–17h</small></a>
+<script>
+(function() {
+  var params = new URLSearchParams(location.search);
+  var s = params.get('secteur');
+  var prod = params.get('produit');
+  if (s) {
+    var sel = document.getElementById('secteur');
+    sel.value = s;
+  }
+  if (prod) {
+    var txt = document.getElementById('besoin');
+    txt.value = 'Produit : ' + prod + '\nPureté / Concentration : \nConditionnement souhaité : ';
+    txt.focus();
+  }
+})();
+</script>
+<script>
+(function() {
+  var form = document.getElementById('devisForm');
+  if (!form) return;
+  form.addEventListener('submit', function(e) {
+    var key = form.querySelector('input[name="access_key"]').value.trim();
+    if (!key || key === 'VOTRE_CLE_WEB3FORMS') {
+      e.preventDefault();
+      var nom = form.querySelector('[name="nom"]').value;
+      var societe = form.querySelector('[name="societe"]').value;
+      var rc = form.querySelector('[name="rc"]').value;
+      var secteur = form.querySelector('[name="secteur"]').value;
+      var besoin = form.querySelector('[name="besoin"]').value;
+      var quantite = form.querySelector('[name="quantite"]').value;
+      var wilaya = form.querySelector('[name="wilaya"]').value;
+      var tel = form.querySelector('[name="tel"]').value;
+      var email = form.querySelector('[name="email"]').value;
+      var body = [
+        "Nouvelle demande de devis ChimieDZ",
+        "Nom : " + nom,
+        "Société : " + societe,
+        "RC / Carte pro : " + rc,
+        "Secteur : " + secteur,
+        "Wilaya : " + wilaya,
+        "Quantité : " + quantite,
+        "Téléphone : " + tel,
+        "E-mail : " + email,
+        "",
+        "Besoin :",
+        besoin
+      ].join("\n");
+      window.location.href = "mailto:abdelhalimakrour@gmail.com?subject="
+        + encodeURIComponent("Demande de devis - " + societe)
+        + "&body=" + encodeURIComponent(body);
+      return;
+    }
+    e.preventDefault();
+    var btn = form.querySelector('button[type="submit"]');
+    var oldText = btn.textContent;
+    btn.disabled = true;
+    btn.textContent = "Envoi en cours...";
+    fetch(form.action, {
+      method: "POST",
+      body: new FormData(form),
+      headers: { "Accept": "application/json" }
+    }).then(function(res) {
+      if (res.ok) {
+        window.location.href = "merci.html";
+      } else {
+        throw new Error("Erreur réseau");
+      }
+    }).catch(function() {
+      btn.disabled = false;
+      btn.textContent = oldText;
+      alert("L'envoi a échoué. Vous pouvez aussi nous écrire directement sur WhatsApp ou par e-mail à abdelhalimakrour@gmail.com.");
+    });
+  });
+})();
+</script>
+</body>
+</html>

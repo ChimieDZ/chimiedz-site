@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Catalogue par secteur | ChimieDZ</title>
+  <meta name="description" content="Recherchez un produit chimique ou parcourez nos 12 secteurs industriels en Algérie.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ChimieDZ">
+  <meta property="og:title" content="Catalogue par secteur | ChimieDZ">
+  <meta property="og:description" content="Recherchez un produit chimique ou parcourez nos 12 secteurs industriels en Algérie.">
+  <meta property="og:url" content="https://chimiedz.com/produits.html">
+  <meta property="og:locale" content="fr_DZ">
+  <link rel="canonical" href="https://chimiedz.com/produits.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="index.html"><span class="mark">Ch</span>Chimie<span class="dz-tag">DZ</span></a>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="produits.html" aria-current="page">Produits</a>
+    <a href="partenaires.html">Fournisseurs</a>
+    <a class="btn sm" href="devis.html">Demander un devis</a>
+  </nav>
+</header>
+<main>
+  <section>
+    <p class="kicker"><svg width="24" height="16" viewBox="0 0 900 600" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex-shrink:0">
+  <rect width="450" height="600" fill="#006633"/>
+  <rect x="450" width="450" height="600" fill="#ffffff"/>
+  <path d="M 580,200 A 150,150 0 1,0 580,400 A 120,120 0 1,1 580,200 Z" fill="#d21034"/>
+  <polygon points="575,300 494,326 544,257 544,343 494,274" fill="#d21034"/>
+</svg> Catalogue professionnel DZ</p>
+    <h1>Catalogue par secteur</h1>
+    <p class="lead">Cliquez directement sur un produit courant pour pré-remplir votre devis, ou filtrez ci-dessous par molécule, usage ou secteur.</p>
+
+    <div class="search-bar">
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="Rechercher un produit (ex. soude caustique, acide citrique, chlorure ferrique, résine...)" aria-label="Rechercher un produit chimique">
+        <button type="button" class="btn ghost" id="clearSearch" style="display:none;padding:10px 16px">Effacer</button>
+      </div>
+      <div class="search-meta">
+        <span id="searchCount">12 secteurs affichés</span>
+        <span>Astuce : cliquez sur un tag produit pour lancer un devis pré-rempli.</span>
+      </div>
+      <div class="search-direct" id="searchDirect">
+        <span>Vous recherchez « <strong id="searchTermText"></strong> » ? Demandez directement un devis :</span>
+        <a class="btn sm" id="directQuoteBtn" href="devis.html" style="background:var(--green);color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:700">Demander un devis pour ce produit</a>
+      </div>
+    </div>
+
+    <div class="grid" id="secteursGrid">
+  <article class="card" style="--c:#006633" data-keywords="pétrochimie et lubrifiants solvants, white spirit, huiles de base, additifs pour lubrifiants white spirit huiles de base solvant naphta additifs lubrifiants"><span class="sym">Pc</span><h3>Pétrochimie et lubrifiants</h3><p>Solvants, white spirit, huiles de base, additifs pour lubrifiants</p><div class="prod-tags"><a href="devis.html?secteur=P%C3%A9trochimie%20et%20lubrifiants&amp;produit=White%20spirit">White spirit</a><a href="devis.html?secteur=P%C3%A9trochimie%20et%20lubrifiants&amp;produit=Huiles%20de%20base">Huiles de base</a><a href="devis.html?secteur=P%C3%A9trochimie%20et%20lubrifiants&amp;produit=Solvant%20naphta">Solvant naphta</a><a href="devis.html?secteur=P%C3%A9trochimie%20et%20lubrifiants&amp;produit=Additifs%20lubrifiants">Additifs lubrifiants</a></div><a class="cta-link" href="devis.html?secteur=P%C3%A9trochimie%20et%20lubrifiants">Demander un devis</a></article>
+  <article class="card" style="--c:#0b7285" data-keywords="traitement de l'eau chlorure ferrique, sulfate d'alumine, hypochlorite, anti-tartre chlorure ferrique sulfate d'alumine hypochlorite de sodium anti-tartre osmose / chaudière"><span class="sym">Ea</span><h3>Traitement de l'eau</h3><p>Chlorure ferrique, sulfate d'alumine, hypochlorite, anti-tartre</p><div class="prod-tags"><a href="devis.html?secteur=Traitement%20de%20l%27eau&amp;produit=Chlorure%20ferrique">Chlorure ferrique</a><a href="devis.html?secteur=Traitement%20de%20l%27eau&amp;produit=Sulfate%20d%27alumine">Sulfate d'alumine</a><a href="devis.html?secteur=Traitement%20de%20l%27eau&amp;produit=Hypochlorite%20de%20sodium">Hypochlorite de sodium</a><a href="devis.html?secteur=Traitement%20de%20l%27eau&amp;produit=Anti-tartre%20osmose%20/%20chaudi%C3%A8re">Anti-tartre osmose / chaudière</a></div><a class="cta-link" href="devis.html?secteur=Traitement%20de%20l%27eau">Demander un devis</a></article>
+  <article class="card" style="--c:#2b8a3e" data-keywords="agriculture engrais npk, urée, correcteurs de sol, produits de traitement (selon agrément) engrais npk urée 46% acide humique sulfate de potassium"><span class="sym">Ag</span><h3>Agriculture</h3><p>Engrais NPK, urée, correcteurs de sol, produits de traitement (selon agrément)</p><div class="prod-tags"><a href="devis.html?secteur=Agriculture&amp;produit=Engrais%20NPK">Engrais NPK</a><a href="devis.html?secteur=Agriculture&amp;produit=Ur%C3%A9e%2046%25">Urée 46%</a><a href="devis.html?secteur=Agriculture&amp;produit=Acide%20humique">Acide humique</a><a href="devis.html?secteur=Agriculture&amp;produit=Sulfate%20de%20potassium">Sulfate de potassium</a></div><a class="cta-link" href="devis.html?secteur=Agriculture">Demander un devis</a></article>
+  <article class="card" style="--c:#d21034" data-keywords="agroalimentaire acide citrique, conservateurs, détergents de nettoyage en place, désinfectants acide citrique sorbate de potassium soude caustique alimentaire acide peracétique"><span class="sym">Aa</span><h3>Agroalimentaire</h3><p>Acide citrique, conservateurs, détergents de nettoyage en place, désinfectants</p><div class="prod-tags"><a href="devis.html?secteur=Agroalimentaire&amp;produit=Acide%20citrique">Acide citrique</a><a href="devis.html?secteur=Agroalimentaire&amp;produit=Sorbate%20de%20potassium">Sorbate de potassium</a><a href="devis.html?secteur=Agroalimentaire&amp;produit=Soude%20caustique%20alimentaire">Soude caustique alimentaire</a><a href="devis.html?secteur=Agroalimentaire&amp;produit=Acide%20perac%C3%A9tique">Acide peracétique</a></div><a class="cta-link" href="devis.html?secteur=Agroalimentaire">Demander un devis</a></article>
+  <article class="card" style="--c:#c2255c" data-keywords="peintures et revêtements résines, dioxyde de titane, diluants, carbonate de calcium dioxyde de titane résine alkyde / acrylique carbonate de calcium xylène / toluène"><span class="sym">Pt</span><h3>Peintures et revêtements</h3><p>Résines, dioxyde de titane, diluants, carbonate de calcium</p><div class="prod-tags"><a href="devis.html?secteur=Peintures%20et%20rev%C3%AAtements&amp;produit=Dioxyde%20de%20titane">Dioxyde de titane</a><a href="devis.html?secteur=Peintures%20et%20rev%C3%AAtements&amp;produit=R%C3%A9sine%20alkyde%20/%20acrylique">Résine alkyde / acrylique</a><a href="devis.html?secteur=Peintures%20et%20rev%C3%AAtements&amp;produit=Carbonate%20de%20calcium">Carbonate de calcium</a><a href="devis.html?secteur=Peintures%20et%20rev%C3%AAtements&amp;produit=Xyl%C3%A8ne%20/%20Tolu%C3%A8ne">Xylène / Toluène</a></div><a class="cta-link" href="devis.html?secteur=Peintures%20et%20rev%C3%AAtements">Demander un devis</a></article>
+  <article class="card" style="--c:#1864ab" data-keywords="laboratoire acétone, éthanol, réactifs analytiques, solutions tampons acétone analytique éthanol 96° / absolu acide sulfurique solutions tampons ph"><span class="sym">Lb</span><h3>Laboratoire</h3><p>Acétone, éthanol, réactifs analytiques, solutions tampons</p><div class="prod-tags"><a href="devis.html?secteur=Laboratoire&amp;produit=Ac%C3%A9tone%20analytique">Acétone analytique</a><a href="devis.html?secteur=Laboratoire&amp;produit=%C3%89thanol%2096%C2%B0%20/%20absolu">Éthanol 96° / absolu</a><a href="devis.html?secteur=Laboratoire&amp;produit=Acide%20sulfurique">Acide sulfurique</a><a href="devis.html?secteur=Laboratoire&amp;produit=Solutions%20tampons%20pH">Solutions tampons pH</a></div><a class="cta-link" href="devis.html?secteur=Laboratoire">Demander un devis</a></article>
+  <article class="card" style="--c:#087f5b" data-keywords="hygiène et entretien détergents, eau de javel, désinfectants, savons industriels sles / texapon acide sulfonique (labsa) hypochlorite concentré ammonium quaternaire"><span class="sym">Hy</span><h3>Hygiène et entretien</h3><p>Détergents, eau de Javel, désinfectants, savons industriels</p><div class="prod-tags"><a href="devis.html?secteur=Hygi%C3%A8ne%20et%20entretien&amp;produit=SLES%20/%20Texapon">SLES / Texapon</a><a href="devis.html?secteur=Hygi%C3%A8ne%20et%20entretien&amp;produit=Acide%20sulfonique%20%28LABSA%29">Acide sulfonique (LABSA)</a><a href="devis.html?secteur=Hygi%C3%A8ne%20et%20entretien&amp;produit=Hypochlorite%20concentr%C3%A9">Hypochlorite concentré</a><a href="devis.html?secteur=Hygi%C3%A8ne%20et%20entretien&amp;produit=Ammonium%20quaternaire">Ammonium quaternaire</a></div><a class="cta-link" href="devis.html?secteur=Hygi%C3%A8ne%20et%20entretien">Demander un devis</a></article>
+  <article class="card" style="--c:#b51736" data-keywords="plastiques et polymères pvc, polyéthylène, plastifiants, colorants masterbatch résine pvc polyéthylène (pehd/pebd) plastifiant dop / dotp masterbatch"><span class="sym">Pl</span><h3>Plastiques et polymères</h3><p>PVC, polyéthylène, plastifiants, colorants masterbatch</p><div class="prod-tags"><a href="devis.html?secteur=Plastiques%20et%20polym%C3%A8res&amp;produit=R%C3%A9sine%20PVC">Résine PVC</a><a href="devis.html?secteur=Plastiques%20et%20polym%C3%A8res&amp;produit=Poly%C3%A9thyl%C3%A8ne%20%28PEHD/PEBD%29">Polyéthylène (PEHD/PEBD)</a><a href="devis.html?secteur=Plastiques%20et%20polym%C3%A8res&amp;produit=Plastifiant%20DOP%20/%20DOTP">Plastifiant DOP / DOTP</a><a href="devis.html?secteur=Plastiques%20et%20polym%C3%A8res&amp;produit=Masterbatch">Masterbatch</a></div><a class="cta-link" href="devis.html?secteur=Plastiques%20et%20polym%C3%A8res">Demander un devis</a></article>
+  <article class="card" style="--c:#b8860b" data-keywords="btp et construction adjuvants béton, résines époxy, étanchéité, produits de décoffrage superplastifiant pce résine époxy huile de décoffrage hydrofuge de masse"><span class="sym">Bt</span><h3>BTP et construction</h3><p>Adjuvants béton, résines époxy, étanchéité, produits de décoffrage</p><div class="prod-tags"><a href="devis.html?secteur=BTP%20et%20construction&amp;produit=Superplastifiant%20PCE">Superplastifiant PCE</a><a href="devis.html?secteur=BTP%20et%20construction&amp;produit=R%C3%A9sine%20%C3%A9poxy">Résine époxy</a><a href="devis.html?secteur=BTP%20et%20construction&amp;produit=Huile%20de%20d%C3%A9coffrage">Huile de décoffrage</a><a href="devis.html?secteur=BTP%20et%20construction&amp;produit=Hydrofuge%20de%20masse">Hydrofuge de masse</a></div><a class="cta-link" href="devis.html?secteur=BTP%20et%20construction">Demander un devis</a></article>
+  <article class="card" style="--c:#862e9c" data-keywords="pharmacie et cosmétique excipients, glycérine, bases cosmétiques, conservateurs glycérine végétale propylène glycol vaseline / paraffine carbomer"><span class="sym">Ph</span><h3>Pharmacie et cosmétique</h3><p>Excipients, glycérine, bases cosmétiques, conservateurs</p><div class="prod-tags"><a href="devis.html?secteur=Pharmacie%20et%20cosm%C3%A9tique&amp;produit=Glyc%C3%A9rine%20v%C3%A9g%C3%A9tale">Glycérine végétale</a><a href="devis.html?secteur=Pharmacie%20et%20cosm%C3%A9tique&amp;produit=Propyl%C3%A8ne%20glycol">Propylène glycol</a><a href="devis.html?secteur=Pharmacie%20et%20cosm%C3%A9tique&amp;produit=Vaseline%20/%20Paraffine">Vaseline / Paraffine</a><a href="devis.html?secteur=Pharmacie%20et%20cosm%C3%A9tique&amp;produit=Carbomer">Carbomer</a></div><a class="cta-link" href="devis.html?secteur=Pharmacie%20et%20cosm%C3%A9tique">Demander un devis</a></article>
+  <article class="card" style="--c:#343a40" data-keywords="mines et métallurgie réactifs de flottation, chaux, soude caustique, traitement de surface soude caustique (naoh) chaux vive / éteinte acide chlorhydrique dégraissant métaux"><span class="sym">Mi</span><h3>Mines et métallurgie</h3><p>Réactifs de flottation, chaux, soude caustique, traitement de surface</p><div class="prod-tags"><a href="devis.html?secteur=Mines%20et%20m%C3%A9tallurgie&amp;produit=Soude%20caustique%20%28NaOH%29">Soude caustique (NaOH)</a><a href="devis.html?secteur=Mines%20et%20m%C3%A9tallurgie&amp;produit=Chaux%20vive%20/%20%C3%A9teinte">Chaux vive / éteinte</a><a href="devis.html?secteur=Mines%20et%20m%C3%A9tallurgie&amp;produit=Acide%20chlorhydrique">Acide chlorhydrique</a><a href="devis.html?secteur=Mines%20et%20m%C3%A9tallurgie&amp;produit=D%C3%A9graissant%20m%C3%A9taux">Dégraissant métaux</a></div><a class="cta-link" href="devis.html?secteur=Mines%20et%20m%C3%A9tallurgie">Demander un devis</a></article>
+  <article class="card" style="--c:#1c7ed6" data-keywords="textile et cuir colorants, tanins, assouplissants, produits de finition colorants réactifs sulfate de chrome assouplissant textile peroxyde d'hydrogène"><span class="sym">Tx</span><h3>Textile et cuir</h3><p>Colorants, tanins, assouplissants, produits de finition</p><div class="prod-tags"><a href="devis.html?secteur=Textile%20et%20cuir&amp;produit=Colorants%20r%C3%A9actifs">Colorants réactifs</a><a href="devis.html?secteur=Textile%20et%20cuir&amp;produit=Sulfate%20de%20chrome">Sulfate de chrome</a><a href="devis.html?secteur=Textile%20et%20cuir&amp;produit=Assouplissant%20textile">Assouplissant textile</a><a href="devis.html?secteur=Textile%20et%20cuir&amp;produit=Peroxyde%20d%27hydrog%C3%A8ne">Peroxyde d'hydrogène</a></div><a class="cta-link" href="devis.html?secteur=Textile%20et%20cuir">Demander un devis</a></article>
+</div>
+  </section>
+</main>
+<footer>
+  <div class="fcols">
+    <div>
+      <strong>ChimieDZ 🇩🇿</strong>
+      <p>Produits chimiques pour les professionnels en Algérie. Nous vous mettons en relation avec le bon fournisseur sur les 58 wilayas.</p>
+    </div>
+    <div>
+      <strong>Contact</strong>
+      <p>Tipaza, Algérie<br><a href="tel:+213549745309">0549 74 53 09</a> (Dim–Jeu, 8h30–17h)<br><a href="mailto:abdelhalimakrour@gmail.com">abdelhalimakrour@gmail.com</a></p>
+    </div>
+    <div>
+      <strong>Liens</strong>
+      <p><a href="produits.html">Catalogue par secteur</a><br><a href="devis.html">Demande de devis</a><br><a href="partenaires.html">Devenir fournisseur partenaire</a><br><a href="mentions-legales.html">Mentions légales et conditions</a></p>
+    </div>
+  </div>
+  <p class="small">ChimieDZ est un intermédiaire : la vente, la livraison et la conformité des produits relèvent du fournisseur. Service réservé aux professionnels en Algérie.</p>
+</footer>
+<a class="wa" href="https://wa.me/213549745309?text=Bonjour%20ChimieDZ%2C%20je%20souhaite%20obtenir%20un%20devis%20pour%20un%20produit%20chimique." aria-label="Écrire sur WhatsApp">WhatsApp <small>• Dim–Jeu 8h30–17h</small></a>
+<script>
+(function() {
+  var input = document.getElementById('searchInput');
+  var clearBtn = document.getElementById('clearSearch');
+  var countEl = document.getElementById('searchCount');
+  var directBox = document.getElementById('searchDirect');
+  var termText = document.getElementById('searchTermText');
+  var directBtn = document.getElementById('directQuoteBtn');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#secteursGrid .card'));
+
+  function norm(s) {
+    return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  }
+
+  function filterCards() {
+    var raw = input.value.trim();
+    var q = norm(raw);
+    var visible = 0;
+
+    cards.forEach(function(card) {
+      var hay = norm(card.getAttribute('data-keywords') || card.textContent);
+      var match = !q || hay.indexOf(q) !== -1;
+      card.classList.toggle('hidden', !match);
+      if (match) visible++;
+    });
+
+    clearBtn.style.display = raw ? 'inline-block' : 'none';
+    countEl.textContent = visible + (visible > 1 ? ' secteurs correspondants' : ' secteur correspondant');
+
+    if (raw.length >= 2) {
+      termText.textContent = raw;
+      directBtn.href = 'devis.html?produit=' + encodeURIComponent(raw);
+      directBox.classList.add('visible');
+    } else {
+      directBox.classList.remove('visible');
+    }
+  }
+
+  input.addEventListener('input', filterCards);
+  clearBtn.addEventListener('click', function() {
+    input.value = '';
+    filterCards();
+    input.focus();
+  });
+})();
+</script>
+</body>
+</html>

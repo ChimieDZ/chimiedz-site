@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Demande envoyée | ChimieDZ</title>
+  <meta name="description" content="Confirmation d'envoi sur ChimieDZ.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ChimieDZ">
+  <meta property="og:title" content="Demande envoyée | ChimieDZ">
+  <meta property="og:description" content="Confirmation d'envoi sur ChimieDZ.">
+  <meta property="og:url" content="https://chimiedz.com/merci.html">
+  <meta property="og:locale" content="fr_DZ">
+  <link rel="canonical" href="https://chimiedz.com/merci.html">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="index.html"><span class="mark">Ch</span>Chimie<span class="dz-tag">DZ</span></a>
+  <nav>
+    <a href="index.html">Accueil</a>
+    <a href="produits.html">Produits</a>
+    <a href="partenaires.html">Fournisseurs</a>
+    <a class="btn sm" href="devis.html">Demander un devis</a>
+  </nav>
+</header>
+<main>
+  <section class="narrow">
+    <p class="kicker"><svg width="24" height="16" viewBox="0 0 900 600" aria-hidden="true" style="border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.12);flex-shrink:0">
+  <rect width="450" height="600" fill="#006633"/>
+  <rect x="450" width="450" height="600" fill="#ffffff"/>
+  <path d="M 580,200 A 150,150 0 1,0 580,400 A 120,120 0 1,1 580,200 Z" fill="#d21034"/>
+  <polygon points="575,300 494,326 544,257 544,343 494,274" fill="#d21034"/>
+</svg> Confirmation</p>
+    <h1 id="merciTitle">Demande envoyée</h1>
+    <p class="lead" id="merciText">Merci. Un e-mail de confirmation vient de vous être envoyé. Nous examinons votre demande et vous mettons en relation avec le fournisseur adapté sous 48 h ouvrées.</p>
+    <p><a class="btn" href="index.html">Retour à l'accueil</a></p>
+  </section>
+</main>
+<footer>
+  <div class="fcols">
+    <div>
+      <strong>ChimieDZ 🇩🇿</strong>
+      <p>Produits chimiques pour les professionnels en Algérie. Nous vous mettons en relation avec le bon fournisseur sur les 58 wilayas.</p>
+    </div>
+    <div>
+      <strong>Contact</strong>
+      <p>Tipaza, Algérie<br><a href="tel:+213549745309">0549 74 53 09</a> (Dim–Jeu, 8h30–17h)<br><a href="mailto:abdelhalimakrour@gmail.com">abdelhalimakrour@gmail.com</a></p>
+    </div>
+    <div>
+      <strong>Liens</strong>
+      <p><a href="produits.html">Catalogue par secteur</a><br><a href="devis.html">Demande de devis</a><br><a href="partenaires.html">Devenir fournisseur partenaire</a><br><a href="mentions-legales.html">Mentions légales et conditions</a></p>
+    </div>
+  </div>
+  <p class="small">ChimieDZ est un intermédiaire : la vente, la livraison et la conformité des produits relèvent du fournisseur. Service réservé aux professionnels en Algérie.</p>
+</footer>
+<a class="wa" href="https://wa.me/213549745309?text=Bonjour%20ChimieDZ%2C%20je%20souhaite%20obtenir%20un%20devis%20pour%20un%20produit%20chimique." aria-label="Écrire sur WhatsApp">WhatsApp <small>• Dim–Jeu 8h30–17h</small></a>
+<script>
+if (new URLSearchParams(location.search).get('type') === 'partenaire') {
+  document.getElementById('merciTitle').textContent = 'Dossier partenaire envoyé';
+  document.getElementById('merciText').textContent = 'Merci pour votre intérêt. Un e-mail de confirmation vous a été adressé. Notre équipe vérifiera vos informations et reviendra vers vous sous 48 h ouvrées.';
+}
+</script>
+</body>
+</html>
